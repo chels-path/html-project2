@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Rustic Spoon • Menu</title>
+    <!-- adding a bit of style to make it pleasant – purely optional, only for visual appeal -->
+    <style>
+        body {
+            background: #fef7e9;
+            font-family: 'Segoe UI', Roboto, system-ui, sans-serif;
+            max-width: 900px;
+            margin: 2rem auto;
+            padding: 0 2rem;
+            color: #2e241f;
+        }
+        h1 {
+            font-size: 3rem;
+            font-weight: 400;
+            border-bottom: 3px double #c49a6c;
+            padding-bottom: 0.4rem;
+            color: #4f3822;
+            letter-spacing: 1px;
+        }
+        h2 {
+            font-size: 2rem;
+            margin: 2rem 0 1rem 0;
+            background: linear-gradient(to right, #f0e0cc, #fef7e9);
+            padding: 0.4rem 1rem;
+            border-radius: 40px 8px 8px 40px;
+            display: inline-block;
+            border-left: 10px solid #b47d5a;
+        }
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        li {
+            background: white;
+            margin: 1.2rem 0;
+            padding: 1.2rem 1.8rem;
+            border-radius: 60px 20px 20px 60px;
+            box-shadow: 0 6px 12px rgba(0,0,0,0.04);
+            border: 1px solid #eddac3;
+        }
+        strong {
+            font-size: 1.5rem;
+            color: #7b4b2a;
+            display: block;
+            margin-bottom: 0.3rem;
+        }
+        p {
+            margin: 0.2rem 0 0 0;
+            color: #4f3f33;
+            font-size: 1.05rem;
+            line-height: 1.5;
+        }
+        .contact-link {
+            margin-top: 3.5rem;
+            padding: 1.5rem 0;
+            text-align: center;
+            background: #f4e2d1;
+            border-radius: 80px;
+        }
+        .contact-link a {
+            background: #7b4b2a;
+            color: white;
+            text-decoration: none;
+            padding: 0.8rem 2.5rem;
+            border-radius: 40px;
+            font-weight: 600;
+            font-size: 1.3rem;
+            letter-spacing: 1px;
+            box-shadow: 0 4px 8px #bba88b;
+            transition: 0.2s;
+        }
+        .contact-link a:hover {
+            background: #9d693f;
+            box-shadow: 0 6px 12px #a78668;
+        }
+        .price-hint {
+            font-size: 0.9rem;
+            color: #95755a;
+            margin-top: 0.4rem;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- main title reflecting restaurant name -->
+    <h1>🌿 The Rustic Spoon · menu</h1>
+
+    <!-- APPETIZERS section -->
+    <h2>🥖 appetizers</h2>
+    <ul>
+        <!-- first appetizer (existing from example, but renamed & creative) -->
+        <li>
+            <strong>Caprese Dream</strong>
+            <p>Heirloom tomatoes, creamy burrata, aged balsamic, fresh basil, and a touch of pistachio crunch.</p>
+            <div class="price-hint">(drizzled with wildflower honey) – 9.5</div>
+        </li>
+        <!-- two more appetizer items (added) -->
+        <li>
+            <strong>Crispy Artichoke Hearts</strong>
+            <p>Panko-breaded artichokes, fried to golden, served with smoked paprika aioli and lemon zest.</p>
+            <div class="price-hint">(gf option available) – 11</div>
+        </li>
+        <li>
+            <strong>Fig & Prosciutto Flatbread</strong>
+            <p>House flatbread, fig jam, aged prosciutto, crumbled gorgonzola, fresh arugula, and a balsamic pearl drizzle.</p>
+            <div class="price-hint">(served warm, serves two) – 14</div>
+        </li>
+    </ul>
+
+    <!-- MAIN COURSES section -->
+    <h2>🍽️ main courses</h2>
+    <ul>
+        <!-- first main (based on grilled salmon, but enhanced) -->
+        <li>
+            <strong>Herb‑Crusted Salmon</strong>
+            <p>Wild salmon with dill & parsley crust, roasted baby potatoes, and lemon‑caper beurre blanc.</p>
+            <div class="price-hint">(ask for it with seasonal vegetables) – 24</div>
+        </li>
+        <!-- two more main courses (added) -->
+        <li>
+            <strong>Saffron Risotto</strong>
+            <p>Carnaroli rice slowly cooked with saffron, porcini mushrooms, and Parmesan foam. Finished with toasted pine nuts.</p>
+            <div class="price-hint">(vegetarian; add grilled prawns +7) – 19</div>
+        </li>
+        <li>
+            <strong>Braised Lamb Shank</strong>
+            <p>Slow‑braised lamb in red wine & rosemary, served on creamy polenta with roasted heirloom carrots.</p>
+            <div class="price-hint">(falls off the bone) – 29</div>
+        </li>
+    </ul>
+
+    <!-- DESSERTS section -->
+    <h2>🍰 desserts</h2>
+    <ul>
+        <!-- first dessert (chocolate fondue reinvented) -->
+        <li>
+            <strong>Dark Chocolate Fondue</strong>
+            <p>Two melted chocolates (bittersweet & salted caramel) with berries, house made marshmallows, and buttery shortbread.</p>
+            <div class="price-hint">(perfect for sharing) – 13</div>
+        </li>
+        <!-- two more dessert items (added) -->
+        <li>
+            <strong>Honey & Thyme Panna Cotta</strong>
+            <p>Silky panna cotta infused with local honey and fresh thyme, topped with macerated figs and lavender shortbread crumble.</p>
+            <div class="price-hint">(gluten‑free) – 10</div>
+        </li>
+        <li>
+            <strong>Baked Alaska “flambé”</strong>
+            <p>Vanilla bean ice cream on a brownie base, torched meringue, and tableside orange liqueur flame.</p>
+            <div class="price-hint">(a dramatic finish) – 15</div>
+        </li>
+    </ul>
+
+    <!-- BOTTOM LINK: contact placeholder (reservations) -->
+    <div class="contact-link">
+        <a href="contact.html" target="_blank" rel="noopener">📞 reserve a table · contact</a>
+        <p style="margin-top:0.8rem; font-size:1rem; color:#5a4738;">(this is a placeholder link — no actual contact page)</p>
+    </div>
+
+    <!-- small footer note, not required but adds personality -->
+    <p style="text-align:center; margin-top:2rem; color:#ab8b70;">✧ open daily 5pm–11pm · the rustic spoon, berwick street ✧</p>
+
+</body>
+</html>
